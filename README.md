@@ -1,3 +1,25 @@
+# 🚀 Velocity ATS
+
+O **Velocity ATS** é uma ferramenta de inteligência artificial projetada para ajudar candidatos a superarem os sistemas de triagem automática (ATS) e recrutadores implacáveis. Em segundos, nossa IA analisa seu currículo frente a uma vaga específica, fornecendo um diagnóstico preciso de suas chances de contratação.
+
+## 🛠 Funcionalidades
+
+- **Análise de Score ATS:** Obtenha uma pontuação de 0 a 100 baseada na compatibilidade com a vaga.
+- **Diagnóstico de Rejeição:** Identifique os 3 erros críticos que estão travando sua triagem.
+- **Dicionário de Palavras-Chave:** Descubra exatamente quais termos técnicos estão faltando no seu currículo.
+- **Feedback Sênior:** Análise comportamental do seu perfil frente à descrição do cargo.
+- **Relatório Premium:** Desbloqueie dicas de reescrita linha a linha e um plano de ação para dobrar suas chances.
+
+## ⚙️ Tecnologias Utilizadas
+
+- **Framework:** Next.js (App Router)
+- **IA Engine:** Groq API (Llama 3)
+- **Pagamentos:** Stripe Checkout
+- **Estilização:** Tailwind CSS
+- **Deploy:** Vercel
+
+**!!!!**
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
